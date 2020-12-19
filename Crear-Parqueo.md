@@ -2,7 +2,7 @@
 
 ParkA como aplicación que permite la gestión de parqueos, este le permite a los usuarios crear y modificar los parqueos que ellos estén alquilando. A continuación presentamos como realizar la creación y modificación de estos.
 
-##Sección de Parqueos
+## Sección de Parqueos
 [[images/Parking Page.jpg | Páguina de Parqueo]]
 En el menú superior de la página hay una opción de "Parqueos". Al darle clic a esta opción se le dirigirá a la sección de Parqueos, donde podrá ver las ganancias que le han hecho las reservaciones de sus parqueos. En esta página puede ver cada uno de sus parqueos registrados y la información de cada uno de ellos
 
