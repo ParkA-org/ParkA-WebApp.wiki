@@ -12,7 +12,7 @@ Para crear un Parqueo, haga click en el botón "Nuevo Parqueo". Después de pres
 [[images/Parking Form.jpg | Formulario para crear un Parqueo]]
 Una vez lleno este formulario. Ya puede crear su parqueo ¡Así de sencillo!
 
-##Visualizar los parqueos
+## Visualizar los parqueos
 Así es como se ven la lista de parqueos, podemos ver que están las opciones de verlos en el mapa y editarlos
 [[images/Parking Cards.jpg|Tus parqueos]]
 
