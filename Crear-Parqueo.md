@@ -1,24 +1,24 @@
-# Guía de Crear Parqueos
+# Guide to Create Parking
 
-ParkA como aplicación que permite la gestión de parqueos, este le permite a los usuarios crear y modificar los parqueos que ellos estén alquilando. A continuación presentamos como realizar la creación y modificación de estos.
+ParkA as an application that allows parking management, this allows users to create and modify the parking spaces that they are renting. Next we present how to create and modify these.
 
-## Sección de Parqueos
+## Parking Section
 [[images/Parking Page.jpg | Páguina de Parqueo]]
-En el menú superior de la página hay una opción de "Parqueos". Al darle clic a esta opción se le dirigirá a la sección de Parqueos, donde podrá ver las ganancias que le han hecho las reservaciones de sus parqueos. En esta página puede ver cada uno de sus parqueos registrados y la información de cada uno de ellos
+In the top menu of the page there is an option "Parking". By clicking on this option you will be directed to the Parking section, where you will be able to see the earnings that your parking reservations have made. On this page you can see each of your registered parking lots and the information of each of them
 
-## Creación de parqueos
+## Creation of parking spaces
 
-Para crear un Parqueo, haga click en el botón "Nuevo Parqueo". Después de presionar el botón aparecerá el siguiente formulario:
+To create a Parking, click on the "New Parking" button. After pressing the button the following form will appear:
 [[images/Parking Form.jpg | Formulario para crear un Parqueo]]
-Una vez lleno este formulario. Ya puede crear su parqueo ¡Así de sencillo!
+Once this form is completed. You can now create your parking lot. It's that simple!
 
-## Visualizar los parqueos
-Así es como se ven la lista de parqueos, podemos ver que están las opciones de verlos en el mapa y editarlos
+## View parking spaces
+This is how the parking list looks, we can see that there are the options to see them on the map and edit them
 [[images/Parking Cards.jpg|Tus parqueos]]
 
-## Editar Parqueos
+## Edit Parking
 
-Al pulsar el botón de Editar en uno de los parqueos, e mostrará el siguiente formulario con la información del parqueo:
+When you press the Edit button in one of the parking spaces, the following form will be displayed with the parking information:
 [[images/Parking Edit.jpg|Página de edición de un parqueo]]
 
-Toda la información es editable y se guardará los cambios que haga en cada uno de los campos
+All the information is editable and the changes you make in each of the fields will be saved
