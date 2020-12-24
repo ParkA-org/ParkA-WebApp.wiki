@@ -6,9 +6,9 @@
   - [User document information](#user-document-information)
   - [User account confirmation](#user-account-confirmation)
 - [Edit user](#user-edit)
-  -[Edit user page](#user-edit-page)
-  -[Edit user form)(#user-edit-form)
-  -[Edit user result)(#user-edit-result)
+  - [User edit page](#user-edit-page)
+  - [User edit form](#user-edit-form)
+  - [User edit result](#user-edit-result)
 
 ## User creation
 In this section of the wiki are the tutorials to create users in the ParkA web app.
@@ -59,6 +59,6 @@ After the page redirect the user to the profile page, the user can click the *Ed
 In the next step the user is redirected to the edit form he can edit fields such as name, last name, profile image, etc. After all the changes are made the user should click the **Guardar** button.
 ![Edit user profile form](https://i.imgur.com/8I3oNJD.png)
 
-###User edit result
+### User edit result
 Finally the page redirect the user again to the profile page where the data is updated with the latest information provided.'
 ![Edit user profile result](https://i.imgur.com/MaDEKX3.png)
